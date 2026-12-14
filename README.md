@@ -2,6 +2,8 @@
 
 Never miss a deadline again. DeadlineSnap lets you right-click any opportunity screenshot or text, and automatically extracts the deadline and details using Google's Gemini AI. Everything is stored persistently and reminds you when the deadline is approaching.
 
+Chrome Web Store: https://chromewebstore.google.com/detail/fdgpagnleggjfmolhaobmapgnhjimhpi?utm_source=item-share-cb
+
 ## Features
 - **Right-click & Capture**: Add deadlines from any image or text on the web.
 - **Global Shortcut `Ctrl+Shift+S`**: Quickly take a screenshot of your active tab.
